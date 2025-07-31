@@ -1,2 +1,0 @@
-username= "alpha123"
-password="Sagar12345"
